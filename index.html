@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonk Cats</title>
+    <link rel="icon" type="image/png" href="/icon.png">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div id="gBox">
+
+        <div id="startSection">
+            <p id="instructions">You can use <b style="color: green;">w, a, s, d</b> for the movements <br> Use <b style="color: green;">Enter</b> key for bonking. <br> Enjoy!!!</p>
+            <button id="startButton">Start Playing</button>
+        </div>
+        
+
+        <div id="pauseSection">
+            <button id="resume">Continue</button>
+            <button class="restart" id="r1">Restart</button>
+        </div>
+
+        <div id="bat"></div>
+
+        <div id="over">
+            <p id="gameOverText">Game Over!!!</p>
+            <button class="restart" id="r2">Play again</button>
+        </div>
+    </div>
+    
+    <div id="details">
+        <div id="time">Time: 0s</div>
+        <div id="score">Score: 0</div>
+        <div id="lives">Lives: 5</div>
+    </div>
+    
+    <audio id="banana" src="BananaCat.mp3"></audio>
+    <audio id="bonk" src="bonk.mp3"></audio>
+    <audio id="gameOver" src="gameOver.mp3"></audio>
+    <audio id="tomScream" src="tomScream.mp3"></audio>
+    <audio id="happi" src="happi.mp3" loop></audio>
+   
+    <script src="js.js"></script>
+</body>
+</html>

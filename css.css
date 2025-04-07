@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: rgb(2, 27, 39);
+    zoom: 1;
+}
+
+#gBox {
+    position: fixed;          
+    top: 20px;                   
+    left: 50%;               
+    transform: translateX(-50%);  
+    width: 960px;             
+    height: 540px;            
+    background-color: rgb(248, 250, 225);  
+}
+
+.cat {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url('cat.png'); 
+    background-size: cover;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+}
+
+#time {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 580px; 
+    color: white;
+    font-size: 20px;
+}
+
+#score {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 610px; 
+    color: white;
+    font-size: 20px;
+}
+
+#lives{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 640px; 
+    color: white;
+    font-size: 20px;
+}
+
+#bat{
+    position: absolute;
+    height: 120px;
+    width: 120px;
+    display: none;
+    background-image: url('bat.png');
+    background-size: cover;
+    z-index: 10;
+}
+
+#pauseSection {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    z-index: 11;
+    display: none; 
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+#pauseSection button {
+    padding: 10px 20px;
+    margin: 10px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+#pause {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#pause:hover {
+    background-color: #45a049;
+}
+
+
+#r1 {
+    background-color: #FF4747;
+    color: white;
+}
+
+.restart:hover {
+    background-color: #D43F3F;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translate(-50%, -45%);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, -50%);
+    }
+}
+
+#startSection {
+    display: block;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0);
+    color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    z-index: 11;
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+#startButton {
+    background: #28a745;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: background 0.3s ease;
+}
+
+#startButton:hover {
+    background: #218838;
+}
+
+#instructions {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 15px;
+    line-height: 1.5;
+    text-align: center;
+    max-width: 400px; 
+}
+
+#over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0);
+    color: #fff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.7);
+    z-index: 11;
+    display: none; 
+    text-align: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+
+#gameOverText {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+#r2 {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #d9534f;
+    color: white;
+    transition: background 0.2s;
+}
+
+#r2:hover {
+    background-color: #c9302c;
+}
+
