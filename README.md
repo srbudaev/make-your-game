@@ -1,6 +1,6 @@
 # 🐱 Bonk Cats Game
 
-![Game Screenshot](gamescreen.png)
+![Game Screenshot](gameshot.png)
 
 ## 🎮 Overview
 
